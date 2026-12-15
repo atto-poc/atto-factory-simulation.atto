@@ -10,3 +10,4 @@ jobs:
       - run: node formal/admission-model.mjs
       - run: node formal/worker-lease-model.mjs
       - run: node formal/durable-outbox-model.mjs
+      - run: node formal/receipt-gate-reference.mjs
