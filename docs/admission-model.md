@@ -44,7 +44,7 @@ Run `node formal/admission-model.mjs`. Operations 0..10 are accept, claim, repai
     "forged": {
       "states": 502,
       "edges": 979,
-      "releases": 8,
+      "releases": 16,
       "bad": 8,
       "witness": [
         0,
